@@ -1,0 +1,40 @@
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Node
+node_modules/
+npm-debug.log*
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sass
+.sass-cache/
+*.css.map
+
+# Logs et bases locales
+*.log
+*.sqlite
+*.db
+
+# Échantillons de malware (projets cyber)
+samples/
+malware/
+*.exe
+*.dll
+
+# Systèmes et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
